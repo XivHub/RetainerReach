@@ -8,7 +8,7 @@ namespace RetainerReach.Windows
 {
     /// <summary>
     /// Settings window: the <see cref="Configuration.MoveTickGap"/> slider, appearance prefs
-    /// (icon scale, column visibility, the shared XIV Hub theme), and a Dev section
+    /// (icon scale, column visibility, the shared XivHub theme), and a Dev section
     /// (<see cref="Configuration.DevLog"/>/<see cref="Configuration.DevLogUrl"/>) for the
     /// XivHubPluginKit <c>DevTelemetry</c> wiring in <c>Plugin.cs</c>.
     /// </summary>
@@ -106,7 +106,7 @@ namespace RetainerReach.Windows
             }
 
             ImGui.Spacing();
-            ImGui.TextColored(HubStyle.Faint, "Theme, shared with every XIV Hub plugin.");
+            ImGui.TextColored(HubStyle.Faint, "Theme, shared with every XivHub plugin.");
             ImGui.Spacing();
             HubThemeEditor.Draw(Plugin.ThemeConfig);
         }

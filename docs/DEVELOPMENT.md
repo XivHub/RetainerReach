@@ -16,7 +16,7 @@ The build writes `RetainerReach.dll` and a packaged `latest.zip` under `Retainer
 ## Publish
 
 Bump `<Version>` in `RetainerReach/RetainerReach.csproj` so Dalamud sees an update, then run `publish-plugin` from the repo
-root. It builds Release and replaces RetainerReach's entry in the XIV Hub `pluginmaster.json`, leaving the
+root. It builds Release and replaces RetainerReach's entry in the XivHub `pluginmaster.json`, leaving the
 other plugins alone.
 
 ## Needs In-Game Verification
